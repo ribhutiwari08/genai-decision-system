@@ -1,36 +1,114 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 GenAI Product Decision & Trade-off Intelligence System
 
-## Getting Started
+An AI-powered web application that helps users analyze product ideas by generating:
 
-First, run the development server:
+- ⚖️ Trade-offs
+- 📌 Feature Priorities
+- 🏗️ System Architecture
+- 🧠 AI-based Explanation
 
-```bash
+---
+
+## 📖 Project Overview
+
+This project uses Generative AI to assist in decision-making for product development.  
+Users can input a product idea (e.g., "Food Delivery App"), and the system generates structured insights like trade-offs, priorities, and architecture suggestions.
+
+---
+
+## ✨ Features
+
+- 🔍 AI-based product idea analysis  
+- ⚖️ Trade-off evaluation  
+- 📌 Must-have & Nice-to-have features  
+- 🏗️ Architecture suggestion (Monolith / Microservices)  
+- 🎨 Modern UI with smooth animations  
+- ⚡ Fast response using AI API  
+
+---
+
+## 🛠️ Tech Stack
+
+- Frontend: Next.js, React, Tailwind CSS  
+- Backend: Next.js API Routes  
+- AI API: Groq API  
+- Deployment: Vercel  
+
+---
+
+## 📂 Project Structure
+
+genai-decision-system/
+│── app/  
+│── components/  
+│── utils/  
+│── public/  
+│── package.json  
+│── README.md  
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+
+git clone https://github.com/ribhutiwari08/genai-decision-system.git
+
+2. Install dependencies:
+
+npm install
+
+3. Add environment variable:
+
+GROQ_API_KEY=your_api_key_here
+
+4. Run the project:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🌐 Live Demo
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+👉 Coming Soon (Deploy on Vercel)
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 📸 Screenshots
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+(Add your project screenshots here)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 👨‍💻 Team Members
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Ribhu Bhushan Tiwari  
+- Member 2  
+- Member 3  
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 📬 Contact
+
+- 📧 Email: your-email@example.com  
+- 💼 LinkedIn: https://linkedin.com/in/your-profile  
+- 💻 GitHub: https://github.com/ribhutiwari08  
+
+---
+
+## 📌 Future Enhancements
+
+- 🔐 User authentication  
+- 📊 Dashboard for multiple ideas  
+- 💾 Save & export results  
+- 🤖 Advanced AI models  
+
+---
+
+## ⭐ Conclusion
+
+This project demonstrates how Generative AI can simplify complex product decisions and improve development planning.
+
+---
+
+🔥 Built with passion using AI 🚀
