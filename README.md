@@ -70,7 +70,7 @@ npm run dev
 
 ## 🌐 Live Demo
 
-👉 Coming Soon (Deploy on Vercel)
+👉 https://genai-decision-system.vercel.app/
 
 ---
 
@@ -83,15 +83,15 @@ npm run dev
 ## 👨‍💻 Team Members
 
 - Ribhu Bhushan Tiwari  
-- Member 2  
-- Member 3  
+- Gunjan 
+- Aditya Kumar
 
 ---
 
 ## 📬 Contact
 
-- 📧 Email: your-email@example.com  
-- 💼 LinkedIn: https://linkedin.com/in/your-profile  
+- 📧 Email: your-ribhubhushan08@gmail.com  
+- 💼 LinkedIn: https://linkedin.com/in/ribhu-bhushan-tiwari-832432262/
 - 💻 GitHub: https://github.com/ribhutiwari08  
 
 ---
